@@ -75,7 +75,3 @@ Estos resultados indican un **buen nivel de precisión** para un modelo inicial 
 - El modelo funciona como una **calculadora predictiva** útil para aplicaciones de fitness.
 - El margen de error es bajo y aceptable para escenarios reales.
 
----
-
-## 📂 Estructura del Repositorio
-
